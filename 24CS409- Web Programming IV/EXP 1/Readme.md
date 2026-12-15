@@ -1,26 +1,58 @@
 
-# EXPERIMENT 01
-
-## Title
-Write the experiment title here.
+# Experiment 1: Introduction to MERN Stack – Development of UniKart Login and Landing Page
 
 ## Aim
-Write the aim of the experiment.
+To develop a responsive UniKart login and landing page using React and Vite, demonstrating a frontend-only login flow and two ordering experiences for the campus and general community.
 
 ## Algorithm
-Write the algorithm of the experiment.
+1. Start the Vite development server and render the React application.
+2. Display the UniKart login form with email/username and password fields.
+3. Validate that the identifier and password have acceptable formats and show field-level messages when they do not.
+4. Compare the submitted details with the built-in demo credentials.
+5. On successful demo login, save a temporary session in the browser and navigate to the protected landing/dashboard page.
+6. Display Normal Ordering Mode for the general public and Campus Ordering Mode for college students.
+7. Let the user select a mode or sign out; signing out clears the temporary session and returns to login.
 
-## Software Required
-MongoDB/ Node.js/ Express.js/ React
+## Software Requirements
+- Windows, macOS, or Linux computer
+- Node.js 18 or later and npm
+- React 18, Vite, React Router, and lucide-react (installed from `package.json`)
+- A modern web browser
+- No MongoDB, Express server, or backend API is required for this experiment
 
-## Program
-Write the program of the expriment.
+## Program / Implementation Details
+- `src/App.jsx` defines the React Router routes, frontend session state, and protected dashboard route.
+- `src/pages/LoginPage.jsx` implements the login form, validation, password visibility toggle, and demo credential check.
+- `src/pages/DashboardPage.jsx` presents the UniKart landing page, navigation, two ordering options, and sign-out action.
+- `src/components/BrandLogo.jsx` and `src/components/ProtectedRoute.jsx` provide reusable UI components.
+- `src/App.css` contains the responsive violet/lavender login and dashboard styles.
+- `public/shopping-illustration.svg` is the included shopping illustration.
+- Authentication is for demonstration only. The demo credentials and check are in frontend code and are not production-secure. No backend or database is contacted.
 
-## Output
-Attach screenshots of the executed queries.
+## Steps to Execute
+Open a terminal in the `24CS409- Web Programming IV/EXP 1` folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (normally `http://localhost:5173`). To create and verify a production build, run:
+
+```bash
+npm run build
+```
+
+## Demo Login Credentials
+- Email: `demo@unikart.edu`
+- Username: `unikart_demo`
+- Password: `Demo@1234`
+
+## Output Screenshots
+Add screenshots of the running login page and the landing page after successful demo login here.
 
 ## Result
-Mention the outcome of the experiment.
+The UniKart login and responsive landing page have been implemented with client-side demo authentication, validation, show/hide password, protected navigation, ordering mode choices, and logout.
 
 ## Date of Submission
-DD/MM/YYYY
+15/12/2026
