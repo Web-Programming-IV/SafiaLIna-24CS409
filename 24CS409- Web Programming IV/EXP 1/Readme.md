@@ -22,6 +22,7 @@ To develop a responsive UniKart login and landing page using React and Vite, dem
 
 ## Program / Implementation Details
 - `src/App.jsx` defines the React Router routes, frontend session state, and protected dashboard route.
+- `src/main.jsx` mounts the React application.
 - `src/pages/LoginPage.jsx` implements the login form, validation, password visibility toggle, and demo credential check.
 - `src/pages/DashboardPage.jsx` presents the UniKart landing page, navigation, two ordering options, and sign-out action.
 - `src/components/BrandLogo.jsx` and `src/components/ProtectedRoute.jsx` provide reusable UI components.
@@ -55,6 +56,12 @@ npm run build
 ![UniKart Login Page](Output/login-output.png)
 
 ![UniKart Dashboard Page](Output/dashboard-output.png)
+
+## Practical Record
+
+The final record uses the existing EXP 1 Word document as its formatting
+reference and includes the complete source for each application file:
+[Introduction to MERN Stack - Final.docx](<Introduction to MERN Stack - Final.docx>).
 
 ## Result
 The UniKart login and responsive landing page have been implemented with client-side demo authentication, validation, show/hide password, protected navigation, ordering mode choices, and logout.
