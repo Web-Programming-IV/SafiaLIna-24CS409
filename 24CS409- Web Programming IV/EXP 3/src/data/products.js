@@ -1,0 +1,77 @@
+export const CATEGORIES = [
+  'All',
+  'Electronics',
+  'Fashion',
+  'Books',
+  'Stationery',
+  'Accessories',
+  'Daily Essentials',
+];
+
+export const PRODUCTS = [
+  {
+    id: 1,
+    name: 'Wireless Study Headphones',
+    category: 'Electronics',
+    price: 1499,
+    description: 'Noise-isolating Bluetooth headphones ideal for lectures and focus.',
+    image: '/images/headphones.svg',
+  },
+  {
+    id: 2,
+    name: '4-Port USB-C Hub',
+    category: 'Electronics',
+    price: 799,
+    description: 'Compact aluminum USB-C adapter for laptops and tablets.',
+    image: '/images/usb-hub.svg',
+  },
+  {
+    id: 3,
+    name: 'UniKart Campus Hoodie',
+    category: 'Fashion',
+    price: 999,
+    description: 'Soft fleece-lined violet hoodie for everyday campus wear.',
+    image: '/images/hoodie.svg',
+  },
+  {
+    id: 4,
+    name: 'Canvas Everyday Tote',
+    category: 'Fashion',
+    price: 449,
+    description: 'Durable cotton tote bag sized for notebooks and daily errands.',
+    image: '/images/tote-bag.svg',
+  },
+  {
+    id: 5,
+    name: 'Full-Stack MERN Guide',
+    category: 'Books',
+    price: 549,
+    description: 'Practical handbook covering MongoDB, Express, React, and Node.',
+    image: '/images/mern-book.svg',
+  },
+  {
+    id: 6,
+    name: 'Spiral Lab Notebook Set',
+    category: 'Stationery',
+    price: 199,
+    description: 'Pack of three ruled 200-page notebooks with gel pen.',
+    image: '/images/notebook-set.svg',
+  },
+  {
+    id: 7,
+    name: 'Padded Laptop Sleeve',
+    category: 'Accessories',
+    price: 649,
+    description: 'Water-resistant 15.6-inch protective sleeve with zip pocket.',
+    image: '/images/laptop-sleeve.svg',
+  },
+  {
+    id: 8,
+    name: 'Insulated Steel Bottle',
+    category: 'Daily Essentials',
+    price: 399,
+    description: '750 ml stainless steel bottle keeping drinks cold for 12 hours.',
+    image: '/images/water-bottle.svg',
+  },
+];
+
