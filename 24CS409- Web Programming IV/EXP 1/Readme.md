@@ -49,7 +49,12 @@ npm run build
 - Password: `Demo@1234`
 
 ## Output Screenshots
-Add screenshots of the running login page and the landing page after successful demo login here.
+- **Login Page:** [login-output.png](Output/login-output.png) — UniKart split-screen login page with validation, show/hide password toggle, and demo credentials.
+- **Dashboard Page:** [dashboard-output.png](Output/dashboard-output.png) — Protected landing page displaying Normal Ordering Mode and Campus Ordering Mode.
+
+![UniKart Login Page](Output/login-output.png)
+
+![UniKart Dashboard Page](Output/dashboard-output.png)
 
 ## Result
 The UniKart login and responsive landing page have been implemented with client-side demo authentication, validation, show/hide password, protected navigation, ordering mode choices, and logout.
