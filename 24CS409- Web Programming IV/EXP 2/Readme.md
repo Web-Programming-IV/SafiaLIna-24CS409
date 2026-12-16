@@ -7,6 +7,12 @@ endpoints for creating, reading, updating, and deleting product documents in
 MongoDB. It is a standalone backend exercise; no React frontend files are
 included in this folder.
 
+## Practical Record
+
+The final practical record follows the existing EXP 1 Word format and includes
+the complete source for each API file:
+[Building REST APIs with Express.js , MongoDB - Final.docx](<Building REST APIs with Express.js , MongoDB - Final.docx>).
+
 ## Requirements
 
 - Node.js 18.11 or later and npm
