@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: unikart-exp10
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: "24CS409- Web Programming IV/EXP 10"
+    buildCommand: npm ci --prefix server && npm ci --prefix client && npm run build --prefix client
+    startCommand: npm start --prefix server
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: DB_NAME
+        value: unikart_exp10
+      - key: MONGODB_URI
+        sync: false

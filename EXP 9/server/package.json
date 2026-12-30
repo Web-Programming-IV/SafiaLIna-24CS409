@@ -1,0 +1,19 @@
+{
+  "name": "unikart-exp9-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Advanced MongoDB operations API for UniKart EXP9",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongoose": "^8.9.5",
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
